@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#6C5CE7">
+<title>Datenschutz – AusflugApp</title>
+<style>
+:root{--accent:#6C5CE7;--dark:#4A3F9E;--bg:#F4F2FB;--box:#EFEBFC;--text:#26263F;--muted:#5c5c75;
+--f-body:system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:light;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);min-height:100vh;font-family:var(--f-body);color:var(--text);padding:0 16px calc(40px + env(safe-area-inset-bottom,0px));}
+header{background:var(--accent);margin:0 -16px 24px;padding:calc(18px + env(safe-area-inset-top,0px)) 16px 18px;color:#fff;font-weight:800;font-size:18px;text-align:center;}
+.wrap{max-width:680px;margin:0 auto;}
+.card{background:#fff;border-radius:24px;padding:28px 22px;box-shadow:0 4px 18px rgba(74,63,158,.12);}
+h1{font-weight:800;font-size:26px;line-height:1.25;color:var(--dark);margin-bottom:6px;overflow-wrap:break-word;hyphens:auto;}
+.stand{font-size:12px;color:var(--muted);margin-bottom:18px;}
+h2{font-size:16px;font-weight:800;margin:22px 0 6px;color:var(--text);text-wrap:balance;}
+p,li{font-size:14px;line-height:1.65;color:var(--muted);}
+p+p{margin-top:8px;}
+ul{padding-left:20px;margin-top:6px;}
+a{color:var(--dark);font-weight:700;}
+.box{background:var(--box);border-radius:14px;padding:14px 16px;margin-top:6px;}
+.box p{color:var(--text);}
+footer{text-align:center;margin-top:18px;font-size:13px;line-height:1.7;color:var(--muted);}
+</style>
+</head>
+<body>
+<header>🗺️ AusflugApp</header>
+<div class="wrap">
+<div class="card">
+<h1>Datenschutzerklärung der AusflugApp</h1>
+<p class="stand">Stand: Dezember 2026 · gilt für die iPhone-App „AusflugApp“</p>
+
+<h2>1. Verantwortlicher</h2>
+<p>Otmane Fakhri<br>Bachstelzenweg 2B<br>65929 Frankfurt am Main<br>Deutschland</p>
+<p>E-Mail: otmane.fakhri10@gmail.com</p>
+
+<h2>2. Das Wichtigste in Kürze</h2>
+<p>Diese App setzt keine Tracking- oder Werbe-Cookies und keine Analyse-Tools ein. Um Ausflugsdaten anzuzeigen, meldet sich die App mit einem Login an (ein gemeinsamer Zugang je Gruppe, kein persönliches Konto für einzelne Teilnehmende). Was du in der Packliste einträgst, bleibt lokal auf deinem Gerät.</p>
+
+<h2>3. Login und Ausflugsdaten (Supabase)</h2>
+<p>Die App zeigt Inhalte nur nach Anmeldung mit einem bereitgestellten Zugang (E-Mail + Passwort) an. Dieser Login sowie die Ausflugs-, Programm- und Quizdaten werden über den Dienst Supabase verarbeitet (Supabase, Inc.). Die Datenbank liegt in einem Rechenzentrum in der EU.</p>
+<p>Beim Login verarbeitet Supabase die eingegebene E-Mail-Adresse, das Passwort und technisch notwendige Verbindungsdaten (z. B. die IP-Adresse). Außerdem erhält die App ein Zugriffs-Token, das verschlüsselt auf deinem Gerät gespeichert wird, damit du dich nicht bei jedem Start neu anmelden musst. Es werden keine individuellen Profile einzelner Teilnehmender angelegt – der Zugang gilt für die ganze Gruppe.</p>
+<p>Die Zugangsdaten bleiben gespeichert, bis der Zugang gelöscht wird. Die Löschung kannst du jederzeit per E-Mail an uns verlangen.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer funktionierenden, abgesicherten App). Soweit im Rahmen der Auftragsverarbeitung Daten außerhalb der EU verarbeitet werden könnten, stützt sich dies auf geeignete Garantien (EU-Standardvertragsklauseln).</p>
+
+<h2>4. Lokale Speicherung auf deinem Gerät</h2>
+<p>Die App speichert zusätzlich einige Angaben lokal auf deinem Gerät, nicht auf einem Server:</p>
+<ul>
+<li>den Anmeldestatus (Zugriffs- und Refresh-Token), damit du angemeldet bleibst; verschlüsselt im Schlüsselbund deines iPhones</li>
+<li>E-Mail-Adresse und Passwort, aber nur, wenn du beim Login „Zugangsdaten merken“ einschaltest; ebenfalls verschlüsselt im Schlüsselbund</li>
+<li>welche Punkte du auf der Packliste abgehakt hast</li>
+<li>welcher Ausflug zuletzt angezeigt wurde</li>
+<li>die zuletzt geladenen Ausflüge, damit sie auch ohne Internet sichtbar sind</li>
+</ul>
+<p>Diese Daten verlassen dein Gerät nicht, außer zur Anmeldung bzw. zum Datenabruf wie unter Punkt 3 beschrieben. Du kannst sie jederzeit löschen, indem du dich in der App abmeldest. Gemerkte Zugangsdaten löschst du, indem du „Zugangsdaten merken“ auf der Login-Seite ausschaltest.</p>
+<p>Tu beides, bevor du die App deinstallierst: Einträge im Schlüsselbund können danach verschlüsselt auf dem Gerät verbleiben. Installierst du die App erneut, löscht sie diese beim ersten Start.</p>
+
+<h2>5. Kontakt per E-Mail</h2>
+<p>Wenn du uns per E-Mail kontaktierst, verarbeiten wir deine Angaben (z. B. Name, E-Mail-Adresse, Inhalt der Nachricht), um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO. Wir löschen die Daten, sobald die Anfrage erledigt ist und keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+
+<h2>6. Deine Rechte</h2>
+<p>Du hast nach der DSGVO das Recht auf Auskunft über deine gespeicherten Daten (Art. 15), Berichtigung (Art. 16) und Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (Art. 21).</p>
+<p>Wende dich dazu einfach per E-Mail an uns. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel beim Hessischen Beauftragten für Datenschutz und Informationsfreiheit, Wiesbaden.</p>
+
+<h2>7. Änderungen</h2>
+<p>Wir passen diese Datenschutzerklärung an, wenn sich die App oder die Rechtslage ändert. Es gilt die jeweils hier veröffentlichte Fassung.</p>
+</div>
+<footer>Hinweis nur zu dieser Internetseite: Sie liegt bei GitHub Pages (GitHub, Inc.). Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie deine IP-Adresse. Die App ruft diese Seite nicht auf.</footer>
+<footer><a href="./">Support</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="impressum.html">Impressum</a></footer>
+</div>
+</body>
+</html>
